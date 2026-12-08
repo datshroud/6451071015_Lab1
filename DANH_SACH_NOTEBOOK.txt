@@ -1,0 +1,36 @@
+MSSV_LAB1_Bai1.ipynb	LAB1 – Bài 1: Đọc dữ liệu Titanic và thống kê cơ bản
+MSSV_LAB1_Bai2.ipynb	LAB1 – Bài 2: Liệt kê 5 thuộc tính có nhiều giá trị rỗng nhất
+MSSV_LAB1_Bai3.ipynb	LAB1 – Bài 3: Khảo sát Age, Sex và Survived
+MSSV_LAB1_Bai4.ipynb	LAB1 – Bài 4: Khảo sát Embarked, Pclass, Survived theo Sex
+MSSV_LAB1_Bai5.ipynb	LAB1 – Bài 5: Thống kê số người thân đi cùng và liên hệ với Survived
+MSSV_LAB1_Bai6.ipynb	LAB1 – Bài 6: Tiền xử lý và biến đổi thuộc tính Titanic
+MSSV_LAB1_Bai7.ipynb	LAB1 – Bài 7: Tạo và đọc dữ liệu Bank Marketing theo bảng mẫu
+MSSV_LAB1_Bai8.ipynb	LAB1 – Bài 8: Khảo sát dữ liệu thiếu và giá trị unknown trong Bank Marketing
+MSSV_LAB1_Bai9.ipynb	LAB1 – Bài 9: Khảo sát nghề nghiệp và khả năng đăng ký tiền gửi
+MSSV_LAB1_Bai10.ipynb	LAB1 – Bài 10: Khảo sát Marital và Education với Subscribe
+MSSV_LAB1_Bai11.ipynb	LAB1 – Bài 11: Khảo sát Default, Loan và Duration với Subscribe
+MSSV_LAB1_Bai12.ipynb	LAB1 – Bài 12: Tiền xử lý và mã hóa Bank Marketing
+MSSV_LAB1_Bai13.ipynb	LAB1 – Bài 13: Đọc dữ liệu bài báo và loại bỏ thẻ HTML
+MSSV_LAB1_Bai14.ipynb	LAB1 – Bài 14: Chuẩn hóa khoảng trắng và tách từ theo dấu cách
+MSSV_LAB1_Bai15.ipynb	LAB1 – Bài 15: Loại bỏ dấu câu trong văn bản
+MSSV_LAB1_Bai16.ipynb	LAB1 – Bài 16: Đọc dữ liệu cảm biến và thêm tên cột
+MSSV_LAB1_Bai17.ipynb	LAB1 – Bài 17: Lọc dữ liệu cảm biến từ ngày 03/01/2018
+MSSV_LAB1_Bai18.ipynb	LAB1 – Bài 18: Tạo minutes và vẽ scatter plot dữ liệu cảm biến
+MSSV_LAB1_Bai19.ipynb	LAB1 – Bài 19: Đọc dữ liệu Online Retail
+MSSV_LAB1_Bai20.ipynb	LAB1 – Bài 20: Làm sạch Description, InvoiceNo và loại hóa đơn tín dụng
+MSSV_LAB1_Bai21.ipynb	LAB1 – Bài 21: Thống kê số dòng dữ liệu theo quốc gia
+MSSV_LAB1_Bai22.ipynb	LAB1 – Bài 22: Lọc United Kingdom, gom nhóm và One-hot Encoding
+MSSV_LAB1_Bai23.ipynb	LAB1 – Bài 23: Apriori và luật kết hợp trên Online Retail UK
+MSSV_LAB1_Bai24.ipynb	LAB1 – Bài 24: Biểu diễn Support–Confidence và so sánh FP-Growth
+MSSV_LAB1_Bai25.ipynb	LAB1 – Bài 25: Đọc dữ liệu Online Retail cho bài Germany
+MSSV_LAB1_Bai26.ipynb	LAB1 – Bài 26: Làm sạch dữ liệu và lọc quốc gia Germany
+MSSV_LAB1_Bai27.ipynb	LAB1 – Bài 27: Gom nhóm giao dịch Germany theo hóa đơn và mặt hàng
+MSSV_LAB1_Bai28.ipynb	LAB1 – Bài 28: Hot Encoding, One-hot Encoding và bỏ POSTAGE tại Germany
+MSSV_LAB1_Bai29.ipynb	LAB1 – Bài 29: Apriori và luật kết hợp Germany
+MSSV_LAB1_Bai30.ipynb	LAB1 – Bài 30: Support–Confidence và FP-Growth Germany
+MSSV_LAB1_Bai31.ipynb	LAB1 – Bài 31: Đọc Groceries Dataset
+MSSV_LAB1_Bai32.ipynb	LAB1 – Bài 32: Chuyển Groceries thành One-hot Encoding
+MSSV_LAB1_Bai33.ipynb	LAB1 – Bài 33: Apriori trên Groceries với min_sup 0.01%–0.1%
+MSSV_LAB1_Bai34.ipynb	LAB1 – Bài 34: FP-Growth trên Groceries với min_sup 0.01%–0.1%
+MSSV_LAB1_Bai35.ipynb	LAB1 – Bài 35: Vẽ biểu đồ so sánh thời gian Apriori và FP-Growth
+MSSV_LAB1_Bai36.ipynb	LAB1 – Bài 36: Đối chiếu số tập phổ biến và nhận xét Groceries

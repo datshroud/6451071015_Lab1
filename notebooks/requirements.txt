@@ -1,0 +1,1 @@
+pandas\nnumpy\nmatplotlib\nseaborn\nscikit-learn\nopenpyxl\nbeautifulsoup4\nmlxtend\njupyter\nnbformat\npython-docx\n
